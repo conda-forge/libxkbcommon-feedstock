@@ -28,7 +28,7 @@ requirements:
     - m4
     - bison
     - cmake
-    - pkg-config
+    - pkgconf
   host:
     - xorg-libxau
     - libxcb
